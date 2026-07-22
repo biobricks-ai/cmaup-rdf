@@ -7,6 +7,7 @@ def test_bounded_all_tables_evidence_and_hexane(tmp_path):
  assert r["n_hexane_ingredient_rows"]==4
  assert "PredictedOralBioavailability" in t and "ReferenceBackedActivityMeasurement" in t
  assert "VLKZOEOYAKHREP-UHFFFAOYSA-N" in t and "pubchem.ncbi.nlm.nih.gov/compound/8058" in t
+ assert "clinicaltrials.gov/study/" in t and "cmaup/target/NPT" in t
 def test_rights_and_identifier_boundaries(tmp_path):
  r=M.convert(SRC,tmp_path/"x.nt",tmp_path/"r.json",1);t=(tmp_path/"x.nt").read_text()
  assert r["rights_status"].startswith("code-only")

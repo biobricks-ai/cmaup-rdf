@@ -46,6 +46,10 @@ def convert(src,out,report,max_rows=None):
      if k=="smiles_valid":ex("build-derived-smiles-valid");continue
      obj=Literal(v);pred=URIRef(BASE+"property/"+slug(k.lower().replace(" ","-")))
      if k in ("Species_Tax_ID","Genus_Tax_ID","Family_Tax_ID"):obj=URIRef("https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id="+str(int(v)))
+     elif k=="Plant_ID":obj=URIRef(BASE+"plant/"+slug(v))
+     elif k in ("Ingredient_ID","np_id"):obj=URIRef(BASE+"ingredient/"+slug(v))
+     elif k=="Target_ID":obj=URIRef(BASE+"target/"+slug(v))
+     elif k=="NCT_ID":obj=URIRef("https://clinicaltrials.gov/study/"+str(v))
      elif k=="Uniprot_ID":obj=URIRef("https://www.uniprot.org/uniprotkb/"+str(v))
      elif k in ("pubchem_cid",) and float(v).is_integer():obj=URIRef("https://pubchem.ncbi.nlm.nih.gov/compound/"+str(int(v)))
      elif k in ("chembl_id","ChEMBL_ID"):obj=URIRef("https://www.ebi.ac.uk/chembl/explore/compound/"+str(v))
