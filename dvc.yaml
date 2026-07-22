@@ -1,0 +1,12 @@
+stages:
+  validate-code-only:
+    cmd: pytest -q
+    deps:
+      - .bb/dependencies.txt
+      - stages/convert.py
+      - tests/test_convert.py
+      - tests/test_health_contract.py
+      - health/source-audit.json
+      - health/source-coverage.json
+      - health/ontology-policy.json
+    always_changed: true

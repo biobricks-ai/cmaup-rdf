@@ -1,0 +1,33 @@
+schema: '2.0'
+stages:
+  validate-code-only:
+    cmd: pytest -q
+    deps:
+    - path: .bb/dependencies.txt
+      hash: md5
+      md5: af51477d66a41394c9ad3e194ec1a459
+      size: 6
+    - path: health/ontology-policy.json
+      hash: md5
+      md5: 0ae52cc2375ecdde4ba66ccb5a149986
+      size: 652
+    - path: health/source-audit.json
+      hash: md5
+      md5: 600e90d3ebc02ccea66c01b998689f6f
+      size: 372
+    - path: health/source-coverage.json
+      hash: md5
+      md5: 4120c7368f125258912f028fc3c23318
+      size: 619
+    - path: stages/convert.py
+      hash: md5
+      md5: c3e10a0cd5927a41007ec678efdb0fe4
+      size: 6811
+    - path: tests/test_convert.py
+      hash: md5
+      md5: 0df3c67bda13ad7d487d40ad76dbfb02
+      size: 1129
+    - path: tests/test_health_contract.py
+      hash: md5
+      md5: 8fcf10634b49a2d2bfd698aa6c3370ea
+      size: 916

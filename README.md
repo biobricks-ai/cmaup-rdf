@@ -8,4 +8,4 @@ Canonical links are emitted for supplied NCBI Taxonomy, PubChem CID, InChIKey, U
 
 n-Hexane is `NPC150271`, PubChem CID 8058, and `VLKZOEOYAKHREP-UHFFFAOYSA-N`. It has two plant links, one predicted oral-bioavailability row, and no target-activity rows.
 
-For an authorized local validation, run `python stages/convert.py --max-rows 100` and `pytest -q`. Coverage audits all 3,379,281 source rows and counts every nonempty cell as mapped or explicitly excluded.
+Run `dvc repro validate-code-only` for the standard output-free validation pipeline. For an authorized local transformation test, run `python stages/convert.py --max-rows 100` and `pytest -q`. Coverage audits all 3,379,281 source rows and counts every nonempty cell as mapped or explicitly excluded. The DVC stage intentionally declares no output, so it cannot publish or cache derived CMAUP data.
