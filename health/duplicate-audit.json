@@ -1,0 +1,1 @@
+{"overlap":["PubChem","ChEMBL","UniProt","ClinicalTrials.gov","ICD-11","plant natural-product databases"],"keys":["CMAUP Plant_ID","Ingredient_ID/np_id","Target_ID","reference ID","canonical external identifiers"],"policy":"Keep CMAUP assertions provenance-scoped; do not collapse predictions, curation flags, literature-backed measurements or DEG-derived associations."}
