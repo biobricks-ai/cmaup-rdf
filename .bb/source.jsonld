@@ -1,0 +1,48 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/cmaup-rdf",
+  "dcterms:title": "CMAUP v2.0 RDF transformation (code-only)",
+  "dcterms:description": "A code-only RDF transformation of CMAUP v2.0 (2024): it models plants, ingredients, targets, reference-backed activity measurements, predicted oral bioavailability, and provenance across all nine CMAUP source tables. The upstream data is CMAUP v2.0 from the BIDD group (NUS) at bidd.group/CMAUP; this repository ships transformation code, tests, and health reports only and emits no redistributed CMAUP data because upstream redistribution rights are unstated.",
+  "dcterms:license": {
+    "@id": "https://bidd.group/CMAUP/download.html",
+    "dcterms:title": "No redistribution or commercial-use license for the CMAUP source; \u00a9 2023 BIDD/NUS (UNSTATED)"
+  },
+  "biobricks:licenseName": "Unstated (upstream CMAUP \u00a9 2023 BIDD/NUS, no redistribution license)",
+  "biobricks:licenseClass": "unknown",
+  "biobricks:merckCommercialUse": "prohibited",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "README.md",
+      "quote": "The CMAUP download is marked \u00a9 BIDD/NUS and offers free downloads, but no explicit redistribution or commercial-use license was found. Generated RDF must not be published until the publisher provides written permission.",
+      "confidence": "high"
+    },
+    {
+      "source": "stages/convert.py",
+      "quote": "\"\"\"Code-only CMAUP RDF transformation; source redistribution rights are unstated.\"\"\"",
+      "confidence": "high"
+    },
+    {
+      "source": "stages/convert.py",
+      "quote": "emit(f,DATASET,DCTERMS.rights,Literal(\"Copyright BIDD/NUS; redistribution license unstated\"))",
+      "confidence": "high"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by the BioBricks licensing-annotation agent. This resource is a code-only RDF transformation whose sole data source is CMAUP v2.0 (BIDD group, NUS, bidd.group/CMAUP). CMAUP publishes no explicit redistribution or commercial-use license (\u00a9 2023 BIDD/NUS), so the derived data inherits that unstated status. The repo is deliberately output-free (the DVC stage declares no output) precisely because redistribution rights are unstated. Governing class = unknown (Lr); commercial use prohibited until BIDD/NUS grants written permission. Same upstream and verdict as the cmaup brick. Human reviewer: no CMAUP-derived RDF may be published or shipped to a commercial licensee without upstream written consent.",
+  "dcterms:publisher": "Bioinformatics & Drug Design group (BIDD), National University of Singapore",
+  "dcterms:bibliographicCitation": "Hou D, Lin H, Feng Y, et al. CMAUP database update 2024. Nucleic Acids Research 2024;52(D1):D1508-D1518. doi:10.1093/nar/gkad921",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "https://bidd.group/CMAUP/",
+      "dcterms:title": "CMAUP: Collective Molecular Activities of Useful Plants (v2.0, 2024 update)",
+      "dcterms:license": {
+        "@id": "https://bidd.group/CMAUP/download.html",
+        "dcterms:title": "UNSTATED - free download, no license or commercial-use grant"
+      },
+      "dcat:landingPage": "https://bidd.group/CMAUP/download.html",
+      "dcterms:publisher": "Bioinformatics & Drug Design group (BIDD), National University of Singapore"
+    }
+  ]
+}
